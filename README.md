@@ -11,14 +11,14 @@ No.	Project	Board
 🛠️ Hardware & Components
 
 Component	Description
-Microcontroller	Easykids 3in1
-Motor 16ga carbon
+* Microcontroller	Easykids 3in1
+* Motor 16ga carbon
 
-Sensors	MassMore red led Sensors x6
-Gyroscope	Bno08x (if used)
-Cam K210
-Servo Emax
-Battery Lipo 1550mah 7.4V
+* Sensors	MassMore red led Sensors x6
+* Gyroscope	Bno08x (if used)
+* Cam K210
+* Servo Emax
+* Battery Lipo 1550mah 7.4V
 
 ⸻
 
